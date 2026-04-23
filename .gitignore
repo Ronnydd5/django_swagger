@@ -1,0 +1,24 @@
+# Archivos binarios de SQLite y configuraciones locales
+db.sqlite3
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+server.log
+
+# Herramientas de pruebas y cobertura
+.coverage
+htmlcov/
+
+# Archivos temporales
+token.txt
+.pytest_cache/
